@@ -1,0 +1,116 @@
+.landing {
+  min-height: calc(100vh - 64px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-image: url('https://images.unsplash.com/photo-1512428813834-c702c7702b78?w=1600&q=85');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.landing-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 40, 15, 0.78) 0%,
+    rgba(30, 70, 30, 0.55) 50%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+}
+
+.landing-content {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  padding: 0 3rem;
+  animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.landing-eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(180, 220, 160, 0.9);
+  margin: 0 0 0.5rem;
+}
+
+.landing-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 900;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-shadow: 0 2px 40px rgba(0,0,0,0.4);
+}
+
+.landing-desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0 0 2.5rem;
+  max-width: 520px;
+}
+
+.landing-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 2rem;
+  background: #4a8c4a;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+  letter-spacing: 0.01em;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(74, 140, 74, 0.4);
+}
+
+.landing-btn svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.2s;
+}
+
+.landing-btn:hover {
+  background: #3a7a3a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(74, 140, 74, 0.5);
+}
+
+.landing-btn:hover svg {
+  transform: translateX(4px);
+}
+
+.landing-scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-6px); }
+}
