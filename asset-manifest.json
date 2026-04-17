@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/paradise-plants/static/css/main.89598890.css",
+    "main.js": "/paradise-plants/static/js/main.2658cad3.js",
+    "index.html": "/paradise-plants/index.html",
+    "main.89598890.css.map": "/paradise-plants/static/css/main.89598890.css.map",
+    "main.2658cad3.js.map": "/paradise-plants/static/js/main.2658cad3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.89598890.css",
+    "static/js/main.2658cad3.js"
+  ]
+}
